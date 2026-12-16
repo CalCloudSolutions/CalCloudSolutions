@@ -14,13 +14,21 @@ I help technology leaders decide what to move to Azure, who should have access t
 
 **[Domain Health Check](https://calcloudsolutions.com/Domain-Health.html)** turns public DNS and registration records into a prioritised report. Each finding shows the evidence, explains what to check next and includes a fix guide. You can download the report as a PDF.
 
-## Resources for your next design review
+## Reference designs
 
-- **[Azure foundations](https://calcloudsolutions.com/Architecture-Azure-Foundation.html)** - Decide which responsibilities belong to the platform team and which stay with application owners.
-- **[Copilot permissions](https://calcloudsolutions.com/Insight-Copilot-Permissions.html)** - Check what pilot users can see before extending access to a wider group.
-- **[Kubernetes operations](https://calcloudsolutions.com/Projects.html#kubernetes)** - Plan workload identity, upgrades, storage and recovery for a cluster.
-- **[PowerShell library](https://calcloudsolutions.com/Scripts.html)** - Inspect eight read-only scripts for Azure, Microsoft 365, Windows and DNS.
-- **[Recovery planner](https://calcloudsolutions.com/Tool-Recovery-Planner.html)** - Compare a recovery test with your targets for downtime and data loss.
+- **[Enterprise AI assistant](https://github.com/CalCloudSolutions/enterprise-ai-architecture)** - Follow a question from sign-in to citation. Use eight test cases to decide whether a pilot is ready to expand.
+- **[Azure landing zone](https://github.com/CalCloudSolutions/azure-landing-zone-design)** - Decide who owns shared services and test a workload handover with a recovery exercise.
+
+## PowerShell projects
+
+Both tools include sample data and offline tests. You can try the reports without a cloud account.
+
+- **[Azure inventory and tag coverage](https://github.com/CalCloudSolutions/azure-inventory-powershell)** - Find ownership and cost allocation gaps in one subscription.
+- **[Microsoft 365 licence review](https://github.com/CalCloudSolutions/m365-license-review)** - Flag low capacity, missing counts and subscription issues before onboarding staff.
+
+## More from Cal Cloud
+
+[Copilot permissions](https://calcloudsolutions.com/Insight-Copilot-Permissions.html) · [Kubernetes operations](https://calcloudsolutions.com/Projects.html#kubernetes) · [PowerShell library](https://calcloudsolutions.com/Scripts.html) · [Recovery planner](https://calcloudsolutions.com/Tool-Recovery-Planner.html)
 
 [Browse all tools, assessments and reference designs →](https://calcloudsolutions.com/Resources.html)
 
