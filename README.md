@@ -10,7 +10,9 @@ I help technology leaders decide what to move to Azure, who should have access t
 
 ## What I build
 
-**[CalShell Studio](https://github.com/CalCloudSolutions/calshell-studio)** is my Windows workbench for PowerShell 7 and Windows PowerShell 5.1. Each engine keeps its own session. You can review the context sent to optional AI assistance and decide what to run. [See how the two engines work](https://github.com/CalCloudSolutions/calshell-studio/blob/main/docs/architecture.md).
+**[CalShell Studio](https://github.com/CalCloudSolutions/calshell-studio)** is my Windows workbench for PowerShell 7 and Windows PowerShell 5.1. Each engine keeps its own session. You can review the context sent to optional AI assistance and decide what to run.
+
+**[Get CalShell Studio free on the Microsoft Store](https://apps.microsoft.com/detail/9PJ5JX65220H)** · [See how the two engines work](https://github.com/CalCloudSolutions/calshell-studio/blob/main/docs/architecture.md)
 
 **[Domain Health Check](https://calcloudsolutions.com/Domain-Health.html)** turns public DNS and registration records into a prioritised report. Each finding shows the evidence, explains what to check next and includes a fix guide. You can download the report as a PDF.
 
