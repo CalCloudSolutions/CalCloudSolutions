@@ -1,21 +1,27 @@
-Hi 👋
+[![Cal Cloud](./assets/cal-cloud.svg)](https://calcloudsolutions.com/)
 
-Check out my website: https://calcloudsolutions.com
+# Cal Pretorius
 
-My name is Cal and I am a Cloud Solutions Architect, I do my best to keep up with all the new trends when it comes to Microsoft Cloud and anything cool in the tech world 😎
+**Principal Cloud Solutions Architect** · Azure, cybersecurity and AI readiness
 
-    🔭 I’m currently working on Azure and DevOps
-    🌱 I do my best to stay up to date especially with IaC/Microsoft/Bicep/DevOps/CyberSecurity
-    ⚒️ I am a big fan of Bicep and love working with YAML pipelines
-    👯 I’m looking to collaborate with any like minded folk
-    🤔 I’m looking to spend more time growing my own personal repo.. at some point..
-    💬 Ask me about Azure/IaC/DevOps/CyberSecurity
-    📫 How to reach me: Twitter @cal-pretorius or via my website: calcloudsolutions.com
-    ⚡ Fun fact 1: I am a huge fan of motorsport such as F1, MotoGP and Supercross/Motocross
-    ⚡ Fun fact 2: I am South African but I have immigrated to the sunny shores of the Cayman Islands
+I help technology leaders decide what to move to Azure, who should have access to sensitive data and when a team is ready for AI. I work with engineers to build the platform, automate releases and test recovery.
 
-[![Linkedin: Ryan Yates](https://img.shields.io/badge/-Cal%20Pretorius-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/cal-pretorius/)](https://www.linkedin.com/in/cal-pretorius/)
+[Discuss a role or project](https://calcloudsolutions.com/Contact.html) · [Experience and CV](https://calcloudsolutions.com/Portfolio.html) · [LinkedIn](https://www.linkedin.com/in/cal-pretorius/)
 
-| Stats |  Languages |
-| --------------- | --------------- |
-| [![Cal's GitHub stats](https://github-readme-stats.vercel.app/api?username=calcloudsolutions&count_private=true&include_all_commits=true&show_icons=true&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats) | [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=calcloudsolutions&layout=compact&langs_count=8)](https://github.com/anuraghazra/github-readme-stats) |
+## What I build
+
+**[CalShell Studio](https://github.com/CalCloudSolutions/calshell-studio)** is my Windows workbench for PowerShell 7 and Windows PowerShell 5.1. Each engine keeps its own session. You can review the context sent to optional AI assistance and decide what to run. [See how the two engines work](https://github.com/CalCloudSolutions/calshell-studio/blob/main/docs/architecture.md).
+
+**[Domain Health Check](https://calcloudsolutions.com/Domain-Health.html)** turns public DNS and registration records into a prioritised report. Each finding shows the evidence, explains what to check next and includes a fix guide. You can download the report as a PDF.
+
+## Resources for your next design review
+
+- **[Azure foundations](https://calcloudsolutions.com/Architecture-Azure-Foundation.html)** - Decide which responsibilities belong to the platform team and which stay with application owners.
+- **[Copilot permissions](https://calcloudsolutions.com/Insight-Copilot-Permissions.html)** - Check what pilot users can see before extending access to a wider group.
+- **[Kubernetes operations](https://calcloudsolutions.com/Projects.html#kubernetes)** - Plan workload identity, upgrades, storage and recovery for a cluster.
+- **[PowerShell library](https://calcloudsolutions.com/Scripts.html)** - Inspect eight read-only scripts for Azure, Microsoft 365, Windows and DNS.
+- **[Recovery planner](https://calcloudsolutions.com/Tool-Recovery-Planner.html)** - Compare a recovery test with your targets for downtime and data loss.
+
+[Browse all tools, assessments and reference designs →](https://calcloudsolutions.com/Resources.html)
+
+I’m always interested in how other teams use Bicep and YAML pipelines to make infrastructure changes easier to review. Away from the keyboard, I follow Formula 1, MotoGP and motocross.
