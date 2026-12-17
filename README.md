@@ -16,6 +16,8 @@ I help technology leaders decide what to move to Azure, who should have access t
 
 **[Domain Health Check](https://calcloudsolutions.com/Domain-Health.html)** turns public DNS and registration records into a prioritised report. Each finding shows the evidence, explains what to check next and includes a fix guide. You can download the report as a PDF.
 
+**[AKS upgrade readiness](https://github.com/CalCloudSolutions/aks-upgrade-readiness)** is a Kubernetes lab for deciding when to pause a node upgrade. Try the offline review, then [watch the rehearsal](https://github.com/CalCloudSolutions/aks-upgrade-readiness/actions/workflows/rehearsal.yml) test a blocked eviction and a replacement pod on a spare worker.
+
 ## Reference designs
 
 - **[Enterprise AI assistant](https://github.com/CalCloudSolutions/enterprise-ai-architecture)** - Follow a question from sign-in to citation. Use eight test cases to decide whether a pilot is ready to expand.
